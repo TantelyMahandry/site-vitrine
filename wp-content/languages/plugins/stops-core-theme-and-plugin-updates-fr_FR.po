@@ -1,0 +1,1428 @@
+# Translation of Plugins - Easy Updates Manager - Stable (latest release) in French (France)
+# This file is distributed under the same license as the Plugins - Easy Updates Manager - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2021-11-19 15:59:06+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: fr\n"
+"Project-Id-Version: Plugins - Easy Updates Manager - Stable (latest release)\n"
+
+#: templates/notices/thanks-for-using-main-dash.php:31
+msgid "%s makes your site fast and efficient.  It cleans the database, compresses images and caches pages for ultimate speed."
+msgstr "%s rend votre site rapide et efficace.  Elle nettoie la base de données, compresse les images et met les pages en cache pour une vitesse ultime."
+
+#: includes/MPSUM_Admin.php:432
+msgid "Manually update your translations and receive periodic translations from the WordPress automatic update component."
+msgstr "Mettez à jour manuellement vos traductions et recevez périodiquement des traductions  du module de mise à jour automatique de WordPress."
+
+#: includes/MPSUM_Admin.php:442
+msgid "Rating"
+msgstr "Évaluation"
+
+#: includes/MPSUM_Admin.php:435
+msgid "Turn off all translation updates and prevent update notices from being shown."
+msgstr "Désactivez toutes les mises à jour de traduction et empêchez l'affichage des avis de mise à jour."
+
+#: includes/MPSUM_Admin.php:437
+msgid "Automatically update all translations as they are ready."
+msgstr "Mettez à jour automatiquement toutes les traductions dès qu'elles sont prêtes."
+
+#: includes/MPSUM_Admin.php:411
+msgid "Turn off automatic updates for plugins."
+msgstr "Désactivez les mises à jour automatiques des plugins."
+
+#: includes/MPSUM_Admin.php:408 includes/MPSUM_Admin.php:423
+#: includes/MPSUM_Admin.php:436
+msgid "Enable auto updates"
+msgstr "Activer les mises à jour automatiques"
+
+#: includes/MPSUM_Admin.php:409
+msgid "Automatically upgrade all plugins."
+msgstr "Mettre automatiquement à niveau tous les plugins."
+
+#: includes/MPSUM_Admin.php:407
+msgid "Turn off all plugin updates and prevent update notices from being shown."
+msgstr "Désactivez toutes les mises à jour du plugin et empêchez l'affichage des notifications de mise à jour."
+
+#: includes/MPSUM_Admin.php:429 includes/MPSUM_Admin_Core.php:278
+msgid "Translation updates"
+msgstr "Mise à jour de traductions"
+
+#: includes/MPSUM_Admin.php:427
+msgid "Choose per theme"
+msgstr "Choix par thème"
+
+#: includes/MPSUM_Admin.php:426
+msgid "Turn off automatic updates for themes."
+msgstr "Désactiver les mises à jour automatique de thèmes"
+
+#: includes/MPSUM_Admin.php:424
+msgid "Enable automatic updates for all themes."
+msgstr "Activer les mises à jour automatique de thèmes"
+
+#: includes/MPSUM_Admin.php:421
+msgid "Turn off all theme updates and prevent update notices from being shown."
+msgstr "Désactiver toutes les mises à jour du thème et empêcher l’affichage des notifications de mise à jour."
+
+#: includes/MPSUM_Admin.php:412
+msgid "Choose per plugin"
+msgstr "Choisir par extension"
+
+#: includes/MPSUM_Admin.php:400
+msgid "Core updates are disabled and will not show up on the updates screen."
+msgstr "Les mises à jour du cœur sont désactivées et n’apparaîtront pas sur l’écran des mises à jour."
+
+#: includes/MPSUM_Admin.php:399
+msgid "Choose how to automatically update WordPress."
+msgstr "Choisissez comment mettre automatiquement à jour WordPress."
+
+#: includes/MPSUM_Admin.php:397
+msgid "Auto update all minor versions"
+msgstr "Mettre à jour automatiquement toutes les versions mineures"
+
+#: includes/MPSUM_Admin.php:396
+msgid "Update WordPress core and minor versions automatically."
+msgstr "Mettre à jour automatiquement le cœur de WordPress et les versions mineures."
+
+#: includes/MPSUM_Admin.php:395
+msgid "Auto update all releases"
+msgstr "Mettre à jour automatiquement toutes les versions"
+
+#: includes/MPSUM_Admin.php:394
+msgid "Turn off all core WordPress updates and prevent update notices from being shown."
+msgstr "Désactiver toutes les mises à jour du cœur de WordPress et empêcher l’affichage des notifications de mise à jour."
+
+#: includes/MPSUM_Admin.php:390 includes/MPSUM_Admin.php:403
+#: includes/MPSUM_Admin.php:417 includes/MPSUM_Admin.php:431
+msgid "Manually update"
+msgstr "Mise à jour manuelle"
+
+#: includes/MPSUM_Admin.php:389
+msgid "This allows you to configure how WordPress updates are handled, including automatic updates."
+msgstr "Cela vous permet de configurer la manière dont les mises à jour de WordPress sont traitées, y compris les mises à jour automatiques."
+
+#: includes/MPSUM_Logs_List_Table.php:734
+msgid "Show notes"
+msgstr "Afficher les notes"
+
+#: includes/MPSUM_Admin_Advanced_Preview.php:35
+msgid "Automatic backup"
+msgstr "Sauvegarde automatique"
+
+#: includes/MPSUM_Admin_Advanced_Preview.php:85
+#: templates/advanced-premium.php:35
+msgid "White-label"
+msgstr "Marque blanche"
+
+#: includes/MPSUM_Admin_Advanced_Preview.php:45
+msgid "Delay automatic updates"
+msgstr "Retarder les mises à jour automatiques"
+
+#: includes/MPSUM_Admin_Advanced_Preview.php:40
+msgid "Automatic update scheduling"
+msgstr "Planification des mises à jour automatiques"
+
+#: includes/MPSUM_Admin_Advanced_Preview.php:50
+msgid "Anonymize updates"
+msgstr "Anonymiser les mises à jour"
+
+#: templates/advanced-premium-preview.php:19
+msgctxt " is included in the sentence: Check out the video and feature list here, or go to our store"
+msgid "go to our store."
+msgstr "aller sur notre boutique."
+
+#: templates/advanced-premium-preview.php:19
+msgctxt " is included in the sentence: Check out the video and feature list here, or go to our store"
+msgid "here"
+msgstr "ici"
+
+#: templates/advanced-premium-preview.php:19
+msgctxt "Full text is: \"Check out the video and feature list here, or go to our store\", but with links added."
+msgid "Check out the video and feature list %s, or %s"
+msgstr "Voir la vidéo et la liste des fonctionnalités %s ou %s"
+
+#: includes/MPSUM_Admin_Advanced_Preview.php:86
+msgid "Customize what branding and notices your clients see in the plugin."
+msgstr "Personnalise la marque et les notifications que vos clients voient dans l’extension."
+
+#: includes/MPSUM_Admin_Advanced_Preview.php:81
+msgid "Runs a check and alerts you about plugins that have been removed from the WordPress directory."
+msgstr "Lance une vérification et vous alerte des extensions qui ont été supprimées du répertoire de WordPress."
+
+#: includes/MPSUM_Admin_Advanced_Preview.php:46
+msgid "Delays the deployment of available automatic updates by a set time, to prevent installing short-lived (e.g. buggy) updates."
+msgstr "Retarde le déploiement de mises à jour automatiques disponibles par un temps donné, pour empêcher l’installation de mises à jour éphémères."
+
+#: templates/advanced-premium-preview.php:10
+msgid "Interested in this feature?"
+msgstr "Intéressé par cette fonctionnalité ?"
+
+#: includes/MPSUM_Admin_Advanced_Preview.php:56
+#: templates/advanced-premium.php:37
+msgid "Integrates with third-party services to allow automatic updates to be triggered via cron or tools like Zapier."
+msgstr "Intégration avec des services tiers pour autoriser les mises à jour automatiques à se déclencher via cron ou des outils tel que Zapier."
+
+#: includes/MPSUM_Admin_Advanced_Preview.php:75
+msgid "Export / import settings"
+msgstr "Exporter/Importer les réglages"
+
+#: includes/MPSUM_Admin_Advanced_Preview.php:41
+msgid "Choose the most convenient time of day to run your automatic updates."
+msgstr "Choisissez l’heure du jour la plus appropriée pour vos mises à jour automatiques."
+
+#: includes/MPSUM_Admin_Advanced_Preview.php:51
+msgid "Controls what is sent to the WordPress.org API; stop sending unnecessary/personal/analytics data."
+msgstr "Contrôle ce qui est envoyé à l’API de WordPress.org; stoppe l’envoi de données personnelles, d’audience ou facultatives."
+
+#: includes/MPSUM_Admin_Advanced_Preview.php:70
+msgid "Plugin safe mode"
+msgstr "Mode sans échec pour les extensions"
+
+#: includes/MPSUM_Admin_Advanced_Preview.php:80
+msgid "Dead plugins"
+msgstr "Extensions non maintenues"
+
+#: includes/easy-updates-manager-notices.php:149
+msgid "Summer sale - 20% off Easy Updates Manager Premium until July 31st"
+msgstr "Promotion de l’été, -20% sur Easy Updates Manager Premium jusqu’au 31 juillet"
+
+#: includes/easy-updates-manager-notices.php:121
+msgid "Happy New Year - 20% off Easy Updates Manager Premium until January 14th"
+msgstr "Bonne année, -20% sur Easy Updates Manager Premium jusqu’au 14 janvier"
+
+#: includes/easy-updates-manager-notices.php:108
+#: includes/easy-updates-manager-notices.php:122
+#: includes/easy-updates-manager-notices.php:136
+#: includes/easy-updates-manager-notices.php:150
+msgid "To benefit, use this discount code:"
+msgstr "Pour en profiter, utilisez le code promo :"
+
+#: includes/easy-updates-manager-notices.php:107
+msgid "Black Friday - 20% off Easy Updates Manager Premium until November 30th"
+msgstr "Black Friday, -20% sur Easy Updates Manager Premium jusqu’au 30 novembre"
+
+#: includes/MPSUM_Admin.php:358
+msgid "Enable logs"
+msgstr "Activer la journalisation"
+
+#: includes/MPSUM_Admin.php:360
+msgid "Disable logs"
+msgstr "Désactiver la journalisation"
+
+#: includes/MPSUM_Admin_Ajax.php:887
+msgid "The admin bar has been disabled."
+msgstr "La barre d’administration a été désactivée."
+
+#: includes/MPSUM_Admin_Bar.php:52
+msgid "Admin bar menu display"
+msgstr "Affichage du menu de la barre d’administration "
+
+#: templates/admin-bar.php:4
+msgid "Disable/enable the Easy Updates Manager admin bar menu"
+msgstr "Activer/Désactiver le menu de la barre d’administration de Easy Updates Manager"
+
+#: templates/admin-bar.php:5
+msgid "The Easy Updates Manager admin bar displays at the top of your installation and allows quick actions to Easy Updates Manager options such as logs and advanced options."
+msgstr "La barre d’administration de Easy Updates Manager s’affiche en haut de votre installation et permet des actions rapides sur les options de Easy Updates Manager comme le journal et les options avancées."
+
+#: includes/MPSUM_Admin_Bar.php:44 templates/admin-bar.php:14
+msgid "Enable"
+msgstr "Activer"
+
+#: includes/MPSUM_Admin_Bar.php:43 templates/admin-bar.php:12
+msgid "Disable"
+msgstr "Désactiver"
+
+#: templates/force-updates.php:71
+msgid "Follow this link to install it."
+msgstr "Suivre ce lien pour l’installer."
+
+#: templates/force-updates.php:49
+msgid "Take a backup before update"
+msgstr "Sauvegarde avant la mise à jour"
+
+#: templates/force-updates.php:48
+msgid "Take a backup first (with UpdraftPlus)"
+msgstr "Sauvegarde avant la mise à jour (avec UpdraftPlus)"
+
+#: templates/force-updates.php:60
+msgid "Follow this link to activate it."
+msgstr "Suivre ce lien pour l’activer."
+
+#: templates/force-updates.php:73
+msgid "You can take backups using UpdraftPlus before updating."
+msgstr "Vous pouvez sauvegarder avec UpdraftPlus avant de mettre à jour."
+
+#: templates/admin-tab-plugins.php:14 templates/admin-tab-themes.php:13
+msgid "Save"
+msgstr "Enregistrer"
+
+#: templates/advanced-premium.php:36
+msgid "Check plugins"
+msgstr "Vérifier les extensions"
+
+#: templates/advanced-premium.php:33
+msgid "Import/export"
+msgstr "Import/export"
+
+#: templates/advanced-premium.php:30
+msgid "Automatic backups"
+msgstr "Sauvegardes automatiques"
+
+#: includes/MPSUM_Logs_List_Table.php:340
+msgctxt "Descending type"
+msgid "DESC"
+msgstr "Desc."
+
+#: includes/MPSUM_Logs_List_Table.php:339
+msgctxt "Ascending type"
+msgid "ASC"
+msgstr "Asc."
+
+#: includes/MPSUM_Logs_List_Table.php:337
+msgid "Order"
+msgstr "Ordre"
+
+#: includes/MPSUM_Admin.php:558 includes/MPSUM_Admin.php:655
+#: includes/MPSUM_Admin_Advanced_Preview.php:101
+#: templates/advanced-premium-preview.php:9
+msgid "Premium"
+msgstr "Premium"
+
+#: includes/MPSUM_Admin_Core.php:230 includes/MPSUM_Plugins_List_Table.php:567
+#: includes/MPSUM_Themes_List_Table.php:438
+msgid "Automatic updates"
+msgstr "Mise à jour automatiques"
+
+#: includes/MPSUM_Admin.php:297
+msgid "Everything"
+msgstr "Tout"
+
+#: includes/MPSUM_Admin.php:296
+msgid "Nothing"
+msgstr "Rien"
+
+#: templates/advanced-premium.php:40
+msgid "Go to our store to get it."
+msgstr "Aller sur notre boutique pour l’obtenir."
+
+#: includes/MPSUM_Admin_Advanced_Preview.php:55
+#: templates/advanced-premium.php:37
+msgid "Webhook"
+msgstr "Crochet web"
+
+#: includes/MPSUM_Admin.php:415 includes/MPSUM_Themes_List_Table.php:398
+msgid "Theme updates"
+msgstr "Mises à jour de thème"
+
+#: includes/MPSUM_Admin.php:401 includes/MPSUM_Plugins_List_Table.php:527
+msgid "Plugin updates"
+msgstr "Mises à jour d’extension"
+
+#: includes/MPSUM_Plugins_List_Table.php:557
+#: includes/MPSUM_Themes_List_Table.php:428
+msgid "Blocked"
+msgstr "Bloqué"
+
+#: includes/MPSUM_Plugins_List_Table.php:550
+#: includes/MPSUM_Themes_List_Table.php:421
+msgid "Allowed"
+msgstr "Autorisé"
+
+#: includes/MPSUM_Logs_List_Table.php:799
+msgid "%s log"
+msgid_plural "%s logs"
+msgstr[0] "%s entrée de journal"
+msgstr[1] "%s entrées de journal"
+
+#: includes/MPSUM_Logs_List_Table.php:454
+msgid "Search"
+msgstr "Rechercher"
+
+#: includes/MPSUM_Logs_List_Table.php:441
+msgid "Cancel"
+msgstr "Annuler"
+
+#: includes/MPSUM_Logs_List_Table.php:441
+msgid "Go"
+msgstr "Aller"
+
+#: includes/MPSUM_Logs_List_Table.php:436
+msgid "End"
+msgstr "Fin"
+
+#: includes/MPSUM_Logs_List_Table.php:432
+msgid "Start"
+msgstr "Début"
+
+#: includes/MPSUM_Logs_List_Table.php:427
+msgid "Export"
+msgstr "Exporter"
+
+#: includes/MPSUM_Exclude_Users.php:38 templates/exclude-users.php:5
+msgid "Exclude users"
+msgstr "Exclure les utilisateurs"
+
+#: templates/advanced-premium.php:31
+msgid "Fully integrates with %s for centralized remote control."
+msgstr "S’intègre pleinement avec %s pour un accès à distante centralisé."
+
+#: templates/advanced-premium.php:28
+msgid "Anonymization"
+msgstr "Anonimisation"
+
+#: templates/advanced-premium.php:27
+msgid "Sends alert when updates have taken place."
+msgstr "Envoie une alerte quand des mises à jour ont eu lieu."
+
+#: templates/advanced-premium.php:25
+msgid "Safe mode"
+msgstr "Mode sans échec"
+
+#: templates/advanced-premium.php:14
+msgid "go to our store."
+msgstr "aller sur notre boutique."
+
+#: templates/advanced-premium.php:29
+msgid "Delayed updates"
+msgstr "Mises à jour retardées"
+
+#: templates/advanced-premium.php:28
+msgid "Controls what is sent to the WordPress.org API; stop sending unnecessary/analytics data."
+msgstr "Contrôle ce qui est envoyé à l’API WordPress; stoppe l’envoi de données facultatives ou d’audience."
+
+#: includes/MPSUM_Themes_List_Table.php:533
+msgid "This theme is inactive for your site."
+msgstr "Ce thème est désactivé sur votre site web."
+
+#: includes/MPSUM_Themes_List_Table.php:531
+msgid "This theme is active for your site."
+msgstr "Ce thème est activé sur votre site web."
+
+#: includes/MPSUM_Themes_List_Table.php:525
+#: includes/MPSUM_Themes_List_Table.php:527
+msgid "View all sites that have this theme installed."
+msgstr "Voir tous les sites qui ont ce thème installé."
+
+#: includes/MPSUM_Admin.php:441
+msgid "Others"
+msgstr "Autres"
+
+#: includes/MPSUM_Admin.php:439
+msgid "Updates settings"
+msgstr "Réglages de mises à jour"
+
+#: includes/MPSUM_Admin.php:319 includes/MPSUM_Admin_Core.php:246
+msgid "Automatically update to new minor releases in your current series (e.g., 4.1.1, 4.1.2, 4.1.3)."
+msgstr "Met à jour automatiquement vers les versions mineures de votre série actuelle (ex. 4.1.1, 4.1.2, 4.1.3)."
+
+#: includes/MPSUM_Admin.php:313
+msgid "Automatically update to new major releases of WordPress (e.g., 4.1, 4.2, 4.3)."
+msgstr "Met à jour automatiquement vers les versions majeures de WordPress (ex. 4.1, 4.2, 4.3)."
+
+#: templates/force-updates.php:20
+msgid "Delayed updates are on, so some assets may not be updated automatically."
+msgstr "Les mises à jour retardées sont activées, donc certaines ressources peuvent ne pas être mises à jour automatiquement."
+
+#: includes/MPSUM_Admin.php:308
+msgid "Automatic updates are off for everything."
+msgstr "Les mises à jour automatiques sont désactivées pour tout."
+
+#: includes/MPSUM_Admin.php:306
+msgid "Automatic updates are on for everything."
+msgstr "Les mises à jour automatiques sont activées pour tout."
+
+#: includes/MPSUM_Admin_Advanced_Preview.php:76
+#: templates/advanced-premium.php:33
+msgid "Export your settings from one site to another for quicker setup."
+msgstr "Exporter vos réglages d’un site à l’autre pour une configuration plus rapide."
+
+#: templates/advanced-premium.php:21
+msgid "Find out about the advantages of upgrading to Easy Updates Manager Premium"
+msgstr "Découvrir les avantages de mettre à niveau Easy Updates Manager Premium"
+
+#: templates/advanced-premium.php:9
+msgid "Get Easy Updates Manager Premium"
+msgstr "Obtenir Easy Updates Manager Premium"
+
+#: templates/advanced-premium.php:43
+msgid "Get Premium Today!"
+msgstr "Obtenir la version Premium aujourd’hui !"
+
+#: templates/advanced-premium.php:23
+msgid "Premium features include:"
+msgstr "Les fonctionnalités Premium incluent :"
+
+#: templates/exclude-users.php:8
+msgid "Users to be forbidden"
+msgstr "Utilisateurs à interdire"
+
+#: templates/exclude-users.php:6
+msgid "Select users who will be forbidden to access the settings of this plugin."
+msgstr "Sélectionner les utilisateurs qui seront interdits d’accès aux réglages de cette extension."
+
+#: templates/advanced-premium.php:36
+msgid "Runs a check for plugins that have been removed from the WordPress directory."
+msgstr "Lance une vérification et vous alerte des extensions qui ont été supprimées du répertoire de WordPress."
+
+#: templates/advanced-premium.php:34
+msgid "Send weekly or monthly reports of pending updates."
+msgstr "Envoie des rapports hebdomadaires ou mensuels des mises à jour en attente."
+
+#: templates/advanced-premium.php:32
+msgid "Automatically prune your logs via scheduled deletion of older entries."
+msgstr "Réduit automatiquement votre journal via la suppression planifiée des anciennes entrées."
+
+#: templates/advanced-premium.php:30
+msgid "Takes a backup before your website is updated via an integration with %s"
+msgstr "Sauvegarde avant les mises à jour du site via une intégration avec %s"
+
+#: templates/advanced-premium.php:26
+msgid "Choose the most convenient time to run your automatic updates."
+msgstr "Choisir l’heure du jour la plus appropriée pour vos mises à jour automatiques."
+
+#: includes/MPSUM_Admin_Advanced_Preview.php:71
+#: templates/advanced-premium.php:25
+msgid "Prevent updates that are not compatible with your current WordPress version or your server's PHP version."
+msgstr "Empêche les mises à jour qui ne sont pas compatibles avec votre version actuelle de WordPress ou de votre version de PHP."
+
+#: templates/advanced-premium.php:14
+msgid "Check out the video and %s below, or %s"
+msgstr "Voir la vidéo et %s ci-dessous ou %s"
+
+#: includes/easy-updates-manager-notices.php:95
+msgid "Rate Easy Updates Manager"
+msgstr "Évaluer Easy Updates Manager"
+
+#: includes/MPSUM_Plugins_List_Table.php:662
+msgid "View all sites that have this plugin installed."
+msgstr "Voir tous les sites qui ont cette extension installée."
+
+#: includes/MPSUM_Admin_Ajax.php:830
+msgid "This theme is not installed on any sites."
+msgstr "Ce thème n’est installé sur aucun site."
+
+#: includes/MPSUM_Themes_List_Table.php:527
+msgid "This theme is not allowed to be activated on your network of sites, but may be enabled for specific sites."
+msgstr "Ce thème n’est pas autorisé à être activé sur votre réseau de sites, mais peut être activé sur des sites spécifiques."
+
+#: includes/MPSUM_Admin_Ajax.php:769 includes/MPSUM_Admin_Ajax.php:803
+msgid "This plugin is not installed on any sites."
+msgstr "Cette extension n’est installée sur aucun site."
+
+#: includes/MPSUM_Plugins_List_Table.php:666
+msgid "This plugin is active for your site."
+msgstr "Cette extension est activée sur votre site."
+
+#: includes/MPSUM_Admin_Ajax.php:872
+msgid "The following sites have this theme activated."
+msgstr "Les sites suivants ont ce thème activé."
+
+#: includes/MPSUM_Plugins_List_Table.php:660
+msgid "This plugin is active for your network."
+msgstr "Cette extension est activée dans votre réseau."
+
+#: includes/MPSUM_Admin.php:388 includes/MPSUM_Admin_Core.php:201
+msgid "WordPress core updates"
+msgstr "Mises à jour du cœur de WordPress"
+
+#: includes/MPSUM_Admin_Ajax.php:808
+msgid "The following sites have this plugin installed"
+msgstr "Les sites suivants ont cette extension installée."
+
+#: templates/advanced-premium.php:26
+msgid "Scheduling updates"
+msgstr "Planification des mises à jour"
+
+#: templates/advanced-premium.php:27
+msgid "External logging"
+msgstr "Journalisation externe"
+
+#: includes/MPSUM_Admin.php:371
+msgid "Your e-mail address settings have been successfully saved."
+msgstr "Vos réglages d’adresse de messagerie ont bien été enregistrés."
+
+#: includes/easy-updates-manager-notices.php:96
+msgid "We hope you like this plugin! If you do, please rate it: positive ratings attract more users, which enables us to keep improving it."
+msgstr "Nous espérons que vous aimez cette extension ! Si c’est le cas, évaluez-la : les notes positives attirent plus d’utilisateurs, ce qui nous permet de continuer à l’améliorer."
+
+#: templates/advanced-premium.php:14
+msgid "feature list"
+msgstr "liste de fonctionnalités"
+
+#: includes/MPSUM_Logs_List_Table.php:441 templates/advanced-premium.php:38
+msgid "Export logs"
+msgstr "Exporter le journal"
+
+#: includes/MPSUM_Commands.php:300 includes/MPSUM_Commands.php:314
+#: includes/MPSUM_Commands.php:380 includes/MPSUM_Commands.php:394
+#: includes/MPSUM_Commands.php:418 includes/MPSUM_Commands.php:432
+#: includes/MPSUM_Commands.php:446 includes/MPSUM_Commands.php:460
+#: includes/MPSUM_Commands.php:474 includes/MPSUM_Commands.php:488
+#: includes/MPSUM_Commands.php:502 includes/MPSUM_Commands.php:516
+#: includes/MPSUM_Commands.php:530 includes/MPSUM_Commands.php:544
+#: includes/MPSUM_Commands.php:558
+#: includes/MPSUM_UpdraftCentral_EUM_Commands.php:28
+msgid "User has insufficient capability to manage options"
+msgstr "L’utilisateur n’a pas les droits pour gérer les options"
+
+#: includes/MPSUM_Commands.php:328
+msgid "User has insufficient capability to promote users"
+msgstr "L’utilisateur n’a pas les droits pour promouvoir des utilisateurs"
+
+#: includes/MPSUM_Commands.php:340 includes/MPSUM_Commands.php:352
+#: includes/MPSUM_Commands.php:366
+msgid "User has insufficient capability to take backups"
+msgstr "L’utilisateur n’a pas les droits pour sauvegarder"
+
+#: templates/advanced-premium-preview.php:17 templates/advanced-premium.php:12
+msgid "Get many more features with Easy Updates Manager Premium."
+msgstr "Obtenir plus de fonctionnalités avec Easy Updates Manager Premium."
+
+#: templates/advanced-premium.php:35
+msgid "Customize what branding and notices your clients see in the plugin settings."
+msgstr "Personnalise l’image de marque et les notifications que vos clients voient dans l’extension."
+
+#: templates/advanced-premium.php:29
+msgid "Delays automatic updates by a set time to prevent installing short-lived (e.g. buggy) updates."
+msgstr "Retarde le déploiement des mises à jour automatiques disponibles par un temps donné, pour empêcher l’installation de mises à jour éphémères."
+
+#: includes/MPSUM_Commands.php:179
+msgid "User has insufficient capability to update themes"
+msgstr "L’utilisateur n’a pas les droits pour mettre à jour les thèmes"
+
+#: includes/MPSUM_Commands.php:133
+msgid "User has insufficient capability to update plugins"
+msgstr "L’utilisateur n’a pas les droits pour mettre à jour les extensions"
+
+#: includes/MPSUM_Commands.php:288
+msgid "User has insufficient capability to save options"
+msgstr "L’utilisateur n’a pas les droits pour enregistrer les options"
+
+#: templates/advanced-premium.php:38
+msgid "Exports logs for your chosen date range for printing or a CSV/JSON for auditing."
+msgstr "Exporte le journal selon votre plage de dates pour l’imprimer ou vers un CSV/JSON pour vérification."
+
+#: templates/advanced-premium.php:32
+msgid "Log clearing"
+msgstr "Nettoyage du journal"
+
+#: templates/notices/horizontal-notice.php:35
+msgid "Get UpdraftPlus"
+msgstr "Obtenir UpdraftPlus"
+
+#: templates/notices/dashboard-constant-warning.php:14
+#: templates/notices/horizontal-notice.php:16
+#: templates/notices/horizontal-notice.php:18
+msgid "Dismiss"
+msgstr "Ignorer"
+
+#: main.php:1081
+msgid "Higher PHP version required"
+msgstr "Version supérieure de PHP nécessaire"
+
+#: main.php:1008
+msgid "Error:"
+msgstr "Erreur :"
+
+#: includes/MPSUM_Plugins_List_Table.php:228
+#: includes/MPSUM_Themes_List_Table.php:629
+msgid "1 plugin"
+msgid_plural "%s plugins"
+msgstr[0] "1 extension"
+msgstr[1] "%s extensions"
+
+#: includes/MPSUM_Admin.php:512 includes/MPSUM_Admin_Ajax.php:1095
+msgid "Updates"
+msgstr "Mises à jour"
+
+#: includes/MPSUM_Admin_Ajax.php:1069
+msgid "Force update checks have been initialized."
+msgstr "Forcer les mises à jour a été initialisé."
+
+#: includes/MPSUM_Admin.php:468
+msgid "Unexpected response:"
+msgstr "Réponse inattendue :"
+
+#: templates/notices/thanks-for-using-main-dash.php:35
+msgid "Premium WooCommerce extensions"
+msgstr "Extensions WooCommerce Premium"
+
+#: templates/notices/thanks-for-using-main-dash.php:31
+msgid "WP-Optimize"
+msgstr "WP-Optimize"
+
+#: templates/notices/horizontal-notice.php:43
+msgid "Get WP-Optimize"
+msgstr "Obtenir WP-Optimize"
+
+#: templates/notices/horizontal-notice.php:41
+msgid "Find out more."
+msgstr "En savoir plus."
+
+#: templates/notices/horizontal-notice.php:39
+msgid "Go there"
+msgstr "Y aller"
+
+#: templates/notices/horizontal-notice.php:37
+msgid "Sign up"
+msgstr "S’inscrire"
+
+#: templates/notices/thanks-for-using-main-dash.php:14
+msgid "Dismiss (for %s months)"
+msgstr "Ignorer (pour %s mois)"
+
+#: templates/notices/horizontal-notice.php:33
+msgid "Review \"Easy Updates Manager\""
+msgstr "Évaluer Easy Updates Manager"
+
+#: templates/notices/horizontal-notice.php:31
+msgid "Get UpdraftCentral"
+msgstr "Obtenir UpdraftCentral"
+
+#: templates/notices/horizontal-notice.php:6
+msgid "notice image"
+msgstr "Image de notification"
+
+#: main.php:1093
+msgid "Higher WordPress version required"
+msgstr "Version plus récente de WordPress nécessaire"
+
+#: includes/easy-updates-manager-notices.php:85
+msgid "Help us improve Easy Updates Manager"
+msgstr "Aidez-nous à améliorer Easy Updates Manager"
+
+#: templates/notices/thanks-for-using-main-dash.php:27
+msgid "%s is a highly efficient way to manage, optimize, update and backup multiple websites from one place."
+msgstr "%s est efficace pour gérer, optimiser, mettre à jour et sauvegarder plusieurs sites web depuis un seul endroit."
+
+#: includes/easy-updates-manager-notices.php:42
+msgid "Always run the UpdraftPlus backup plugin before you update"
+msgstr "Toujours lancer l’extension de sauvegarde UpdraftPlus avant de mettre à jour"
+
+#: includes/easy-updates-manager-notices.php:43
+msgid "UpdraftPlus is the world’s highest ranking and most popular backup plugin."
+msgstr "UpdraftPlus est l’extension de sauvegarde la mieux notée."
+
+#: main.php:577
+msgid "Easy Updates Manager (Free) has been de-activated, because Easy Updates Manager Premium is active."
+msgstr "Easy Updates Manager (gratuit) a été désactivé, car Easy Updates Manager Premium est activé."
+
+#: templates/notices/thanks-for-using-main-dash.php:20
+msgid "Super-charge and secure your WordPress site with our other top plugins:"
+msgstr "Améliorer et sécuriser votre site WordPress avec nos autres extensions :"
+
+#: includes/MPSUM_Admin.php:471
+msgid "Working..."
+msgstr "En cours…"
+
+#: main.php:1008
+msgid "template not found"
+msgstr "modèle non trouvé"
+
+#: main.php:1082 main.php:1094
+msgid "The %s plugin requires %s version %s or higher - your current version is only %s."
+msgstr "L’extension %s requiert %s version %s ou supérieur ; votre version actuelle est seulement %s."
+
+#: templates/notices/thanks-for-using-main-dash.php:16
+msgid "Thank you for installing Easy Updates Manager!"
+msgstr "Merci pour avoir installé Easy Updates Manager !"
+
+#: includes/MPSUM_Admin.php:298
+msgctxt "Option allows for configuration"
+msgid "Custom"
+msgstr "Personnalisé"
+
+#: includes/MPSUM_Admin.php:295
+msgctxt "Option disabled"
+msgid "Off"
+msgstr "Désactivé"
+
+#: includes/MPSUM_Admin.php:294
+msgctxt "Option enabled"
+msgid "On"
+msgstr "Activé"
+
+#: includes/MPSUM_Admin.php:309
+msgid "You have selected to customize the updates below."
+msgstr "Vous avez choisi de personnaliser les mises à jour ci-dessous."
+
+#: includes/MPSUM_Admin.php:315
+msgid "Automatic major release updates are now turned on."
+msgstr "Les mises à jour majeures automatiques sont maintenant activées."
+
+#: includes/MPSUM_Admin.php:317
+msgid "Automatic major release updates are now turned off."
+msgstr "Les mises à jour majeures automatiques sont maintenant désactivées."
+
+#: includes/MPSUM_Admin.php:321
+msgid "Automatic minor release updates are now turned on."
+msgstr "Les mises à jour mineures automatiques sont maintenant activées."
+
+#: includes/MPSUM_Admin.php:323
+msgid "Automatic minor release updates are now turned off."
+msgstr "Les mises à jour mineures automatiques sont maintenant désactivées."
+
+#: includes/MPSUM_Admin.php:329
+msgid "Automatic development release updates are now turned off."
+msgstr "Les mises à jour automatiques de version de développement sont maintenant désactivées."
+
+#: includes/MPSUM_Admin.php:333
+msgid "Automatic translation updates are now turned on."
+msgstr "Les mises à jour automatiques de traduction sont maintenant activées."
+
+#: includes/MPSUM_Admin.php:335
+msgid "Automatic translation updates are now turned off."
+msgstr "Les mises à jour automatiques de traduction sont maintenant désactivées."
+
+#: includes/MPSUM_Admin.php:327
+msgid "Automatic development release updates are now turned on."
+msgstr "Les mises à jour automatiques de version de développement sont maintenant activées."
+
+#: includes/MPSUM_Admin.php:355
+msgctxt "Log what is stored when assets update"
+msgid "Logs"
+msgstr "Journal"
+
+#: includes/MPSUM_Admin.php:438
+msgid "Translation updates are disabled."
+msgstr "Les mises à jour de traductions sont désactivées."
+
+#: includes/MPSUM_Admin.php:433
+msgid "Translation updates are enabled."
+msgstr "Les mises à jour de traductions sont activées."
+
+#: includes/MPSUM_Admin.php:402
+msgid "This allows you to disable or enable all plugin updates, including automatic updates."
+msgstr "Cela vous autorise à activer ou désactiver toutes les mises à jour, incluant les mises à jour automatiques."
+
+#: includes/MPSUM_Admin.php:373
+msgid "Please enter an e-mail address"
+msgstr "Veuillez saisir une adresse e-mail"
+
+#: includes/MPSUM_Admin.php:372
+msgid "Save e-mail addresses"
+msgstr "Enregistrer les adresses e-mail"
+
+#: includes/MPSUM_Admin.php:369
+msgid "Enter comma-separated e-mail addresses"
+msgstr "Saisir les adresses e-mail séparées par des virgules"
+
+#: includes/MPSUM_Admin.php:368
+msgid "Add an e-mail address"
+msgstr "Ajouter une adresse e-mail"
+
+#: includes/MPSUM_Admin.php:349 includes/MPSUM_Admin.php:353
+msgid "Disable all updates"
+msgstr "Désactiver toutes les mises à jour"
+
+#: includes/MPSUM_Admin.php:352
+msgid "Updates are allowed; however, you still need to configure the updates below."
+msgstr "Toutes les mises à jour sont autorisées, cependant vous devez toujours configurer les mises à jour ci-dessous."
+
+#: includes/MPSUM_Admin.php:414
+msgid "Plugin updates are disabled."
+msgstr "Les mises à jour d’extension sont désactivées."
+
+#: includes/MPSUM_Admin.php:406
+msgid "Disable plugin updates"
+msgstr "Désactiver les mises à jour d’extension"
+
+#: includes/MPSUM_Admin.php:405
+msgid "Plugin updates are enabled."
+msgstr "Les mises à jour d’extension sont activées."
+
+#: includes/MPSUM_Admin.php:351
+msgid "Enable all updates"
+msgstr "Activer toutes les mises à jour"
+
+#: includes/MPSUM_Admin.php:339
+msgid "Automatic updates for plugins are now at their default setting (default is off)."
+msgstr "Les mises à jour automatiques pour les extensions sont maintenant sur le réglage par défaut (par défaut : désactivé)."
+
+#: includes/MPSUM_Admin.php:341
+msgid "Automatic updates for plugins are now off."
+msgstr "Les mises à jour automatiques pour les extensions sont maintenant désactivées."
+
+#: includes/MPSUM_Admin.php:340
+msgid "Automatic updates for plugins are now on."
+msgstr "Les mises à jour automatiques pour les extensions sont maintenant activées."
+
+#: includes/MPSUM_Admin.php:345
+msgid "Automatic updates for themes are now at their default setting (default is off)."
+msgstr "Les mises à jour automatiques pour les thèmes sont maintenant sur le réglage par défaut (par défaut : désactivé)."
+
+#: includes/MPSUM_Admin.php:347
+msgid "Automatic updates for themes are now off."
+msgstr "Les mises à jour automatiques pour les thèmes sont maintenant désactivées."
+
+#: includes/MPSUM_Admin.php:346
+msgid "Automatic updates for themes are now on."
+msgstr "Les mises à jour automatiques de thème sont maintenant activées."
+
+#: includes/MPSUM_Admin.php:393
+msgid "Disable core updates"
+msgstr "Désactiver les mises à jour du cœur."
+
+#: includes/MPSUM_Admin.php:420
+msgid "Disable theme updates"
+msgstr "Désactiver les mises à jour de thème"
+
+#: includes/MPSUM_Admin.php:422
+msgid "Theme updates are disabled."
+msgstr "Les mises à jour de thème sont désactivées."
+
+#: includes/MPSUM_Admin.php:419
+msgid "Theme updates are enabled."
+msgstr "Les mises à jour de thème sont activées."
+
+#: includes/MPSUM_Plugins_List_Table.php:594
+#: includes/MPSUM_Themes_List_Table.php:465
+msgid "Off"
+msgstr "Désactivé"
+
+#: includes/MPSUM_Plugins_List_Table.php:587
+#: includes/MPSUM_Themes_List_Table.php:458
+msgid "On"
+msgstr "Activé"
+
+#: includes/MPSUM_Admin.php:361
+msgid "Logs are disabled."
+msgstr "La journalisation est désactivée."
+
+#: includes/MPSUM_Admin.php:374 includes/MPSUM_Admin.php:470
+msgid "Saving..."
+msgstr "Enregistrement&hellip;"
+
+#: includes/MPSUM_Admin.php:370
+msgid "One or more e-mail addresses are invalid."
+msgstr "Une ou plusieurs adresse de messagerie sont non valides."
+
+#: includes/MPSUM_Admin.php:325
+msgid "Allow your install to receive development updates for WordPress core (for advanced users only)"
+msgstr "Permettre à votre installation de recevoir les mises à jour de version de développement pour le cœur de WordPress (utilisateurs avancés uniquement)"
+
+#: includes/MPSUM_Admin.php:334 includes/MPSUM_Admin.php:434
+msgid "Disable translation updates"
+msgstr "Désactiver les mise à jour de traductions"
+
+#: includes/MPSUM_Logs_List_Table.php:491
+msgctxt "Column header for version number in logs"
+msgid "From"
+msgstr "De"
+
+#: includes/MPSUM_Logs_List_Table.php:492
+msgctxt "Column header for version number in logs"
+msgid "To"
+msgstr "Vers"
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: main.php
+msgid "https://easyupdatesmanager.com"
+msgstr "https://easyupdatesmanager.com"
+
+#: includes/MPSUM_Admin.php:460
+msgctxt "Show or hide admin tabs"
+msgid "Tabs"
+msgstr "Onglets"
+
+#: includes/MPSUM_Logs_List_Table.php:355
+msgctxt "Show WordPress core updates"
+msgid "Core"
+msgstr "Cœur"
+
+#: includes/MPSUM_Logs_List_Table.php:358
+msgctxt "Show WordPress translation updates"
+msgid "Translations"
+msgstr "Traductions"
+
+#: includes/MPSUM_Logs_List_Table.php:373
+msgctxt "Show status updates that are successful"
+msgid "Success"
+msgstr "Succès"
+
+#: includes/MPSUM_Logs_List_Table.php:374
+msgctxt "Show status updates that are not successful"
+msgid "Failures"
+msgstr "Échecs"
+
+#: includes/MPSUM_Logs_List_Table.php:417
+msgid "Filter"
+msgstr "Filtrer"
+
+#: includes/MPSUM_Logs_List_Table.php:488
+msgctxt "Column header for logs"
+msgid "User"
+msgstr "Utilisateur"
+
+#: includes/MPSUM_Logs_List_Table.php:489
+msgctxt "Column header for logs"
+msgid "Name"
+msgstr "Nom"
+
+#: includes/MPSUM_Logs_List_Table.php:490
+msgctxt "Column header for logs"
+msgid "Type"
+msgstr "Type"
+
+#: includes/MPSUM_Logs_List_Table.php:493
+msgctxt "Column header for logs"
+msgid "Action"
+msgstr "Action"
+
+#: includes/MPSUM_Logs_List_Table.php:495
+msgctxt "Column header for logs"
+msgid "Date"
+msgstr "Date"
+
+#: templates/admin-tab-logs.php:9
+msgid "Please note that this feature does not necessarily work for premium themes and plugins."
+msgstr "Veuillez noter que cette fonction ne fonctionne pas forcément pour les thèmes et extensions premiums."
+
+#: includes/MPSUM_Logs_List_Table.php:523
+#: includes/MPSUM_Logs_List_Table.php:681
+msgctxt "No user found"
+msgid "None"
+msgstr "Aucun"
+
+#: includes/MPSUM_Logs_List_Table.php:536
+#: includes/MPSUM_Logs_List_Table.php:694
+msgctxt "update type"
+msgid "core"
+msgstr "cœur"
+
+#: includes/MPSUM_Logs_List_Table.php:538
+#: includes/MPSUM_Logs_List_Table.php:696
+msgctxt "update type"
+msgid "translation"
+msgstr "traduction"
+
+#: includes/MPSUM_Logs_List_Table.php:540
+#: includes/MPSUM_Logs_List_Table.php:698
+msgctxt "update type"
+msgid "plugin"
+msgstr "extension"
+
+#: includes/MPSUM_Logs_List_Table.php:542
+#: includes/MPSUM_Logs_List_Table.php:700
+msgctxt "update type"
+msgid "theme"
+msgstr "thème"
+
+#: includes/MPSUM_Logs_List_Table.php:557
+#: includes/MPSUM_Logs_List_Table.php:715
+msgctxt "update type - manual or automatic updates"
+msgid "automatic"
+msgstr "automatique"
+
+#: includes/MPSUM_Logs_List_Table.php:564
+#: includes/MPSUM_Logs_List_Table.php:722
+msgid "Success"
+msgstr "Réussite"
+
+#: includes/MPSUM_Logs_List_Table.php:568
+#: includes/MPSUM_Logs_List_Table.php:726
+msgid "Failure"
+msgstr "Échec"
+
+#. Description of the plugin
+#: main.php
+msgid "Manage and disable WordPress updates, including core, plugin, theme, and automatic updates - Works with Multisite and has built-in logging features."
+msgstr "Gérer et désactiver les mises à jour de WordPress, cœur, extension, thème et mises à jour automatiques - Fonctionne avec un multi-site et possède des fonctions de connexion intégrées. "
+
+#. Author of the plugin
+#: main.php
+msgid "Easy Updates Manager Team"
+msgstr "Équipe Easy Updates Manager"
+
+#: includes/MPSUM_Logs_List_Table.php:555
+#: includes/MPSUM_Logs_List_Table.php:713
+msgctxt "update type - manual or automatic updates"
+msgid "manual"
+msgstr "manuelle"
+
+#: includes/MPSUM_Logs_List_Table.php:494
+msgctxt "Column header for logs"
+msgid "Status"
+msgstr "État"
+
+#: includes/MPSUM_Admin_Help.php:26
+msgid "Donate"
+msgstr "Faire un don"
+
+#: templates/admin-tab-logs.php:3
+msgid "Clear logs"
+msgstr "Vider le journal"
+
+#: includes/MPSUM_Admin_Ajax.php:1171
+msgid "Logs have been emptied"
+msgstr "Le journal a été vidé"
+
+#: includes/MPSUM_Admin_Ajax.php:1159
+msgid "Logs are now enabled"
+msgstr "La journalisation est activée"
+
+#: includes/MPSUM_Admin.php:357 includes/MPSUM_Admin.php:543
+#: includes/MPSUM_Admin.php:642 includes/MPSUM_Admin_Help.php:50
+msgid "Logs"
+msgstr "Journal"
+
+#: includes/MPSUM_Plugins_List_Table.php:424
+msgid "Files in the %s directory are executed automatically."
+msgstr "Les fichiers du répertoire %s sont exécutés automatiquement."
+
+#: includes/MPSUM_Admin_Core.php:262 includes/MPSUM_Admin_Core.php:272
+msgid "Default"
+msgstr "Valeur par défaut"
+
+#: includes/MPSUM_Admin.php:519 includes/MPSUM_Admin.php:623
+#: includes/MPSUM_Admin_Help.php:47
+msgid "General"
+msgstr "Général"
+
+#: includes/MPSUM_Admin_Help.php:29 includes/MPSUM_Admin_Help.php:92
+msgid "Documentation"
+msgstr "Documentation"
+
+#: includes/MPSUM_Themes_List_Table.php:371
+msgid "Select"
+msgstr "Sélectionner"
+
+#: includes/MPSUM_Admin.php:464 includes/MPSUM_Admin_Core.php:196
+#: includes/MPSUM_Admin_Core.php:204 includes/MPSUM_Admin_Core.php:212
+#: includes/MPSUM_Admin_Core.php:219 includes/MPSUM_Admin_Core.php:226
+#: includes/MPSUM_Admin_Core.php:237 includes/MPSUM_Admin_Core.php:245
+#: includes/MPSUM_Admin_Core.php:253 includes/MPSUM_Admin_Core.php:261
+#: includes/MPSUM_Admin_Core.php:271 includes/MPSUM_Admin_Core.php:281
+#: includes/MPSUM_Admin_Core.php:331 includes/MPSUM_Admin_Core.php:339
+msgid "Disabled"
+msgstr "Désactivé"
+
+#: includes/MPSUM_Themes_List_Table.php:258
+msgid "Theme"
+msgstr "Thème"
+
+#: includes/MPSUM_Plugins_List_Table.php:311
+#: includes/MPSUM_Themes_List_Table.php:259
+msgid "Description"
+msgstr "Description"
+
+#: includes/MPSUM_List_Table.php:456
+msgid "Bulk Actions"
+msgstr "Actions groupées"
+
+#: includes/MPSUM_Admin.php:527 includes/MPSUM_Admin.php:630
+#: includes/MPSUM_Admin_Ajax.php:1096 includes/MPSUM_Admin_Help.php:48
+msgid "Plugins"
+msgstr "Extensions"
+
+#: includes/MPSUM_Admin_Help.php:98
+msgid "Capability"
+msgstr "Capacité"
+
+#: includes/MPSUM_Admin_Help.php:80
+msgid "Overview"
+msgstr "Vue d'ensemble"
+
+#: includes/MPSUM_Admin.php:463 includes/MPSUM_Admin_Core.php:195
+#: includes/MPSUM_Admin_Core.php:203 includes/MPSUM_Admin_Core.php:211
+#: includes/MPSUM_Admin_Core.php:218 includes/MPSUM_Admin_Core.php:225
+#: includes/MPSUM_Admin_Core.php:236 includes/MPSUM_Admin_Core.php:244
+#: includes/MPSUM_Admin_Core.php:252 includes/MPSUM_Admin_Core.php:260
+#: includes/MPSUM_Admin_Core.php:270 includes/MPSUM_Admin_Core.php:280
+#: includes/MPSUM_Admin_Core.php:330 includes/MPSUM_Admin_Core.php:338
+msgid "Enabled"
+msgstr "Activé"
+
+#: includes/MPSUM_Admin.php:550 includes/MPSUM_Admin.php:648
+#: includes/MPSUM_Admin_Help.php:51
+msgid "Advanced"
+msgstr "Avancé"
+
+#: includes/MPSUM_Plugins_List_Table.php:310
+msgid "Plugin"
+msgstr "Extension"
+
+#: includes/MPSUM_Plugins_List_Table.php:610
+#: includes/MPSUM_Themes_List_Table.php:486
+msgid "Version %s"
+msgstr "Version %s"
+
+#: includes/MPSUM_Plugins_List_Table.php:431
+msgid "Drop-ins are advanced plugins in the %s directory that replace WordPress functionality when present."
+msgstr "Les &laquo;&nbsp;drop-ins&nbsp;&raquo; sont des extensions avancées contenues dans le dossier %s&nbsp;; elles peuvent remplacer certaines fonctionnalités de WordPress."
+
+#: includes/MPSUM_List_Table.php:780 includes/MPSUM_Logs_List_Table.php:880
+msgid "Previous page"
+msgstr "Page précédente"
+
+#: includes/MPSUM_List_Table.php:809 includes/MPSUM_Logs_List_Table.php:909
+msgid "Next page"
+msgstr "Page suivante"
+
+#: includes/MPSUM_Admin_Help.php:86
+msgid "Navigation"
+msgstr "Navigation"
+
+#: includes/MPSUM_List_Table.php:328 includes/MPSUM_Logs.php:443
+msgid "No items found."
+msgstr "Aucun élément trouvé."
+
+#. translators: 1: month name, 2: 4-digit year
+#: includes/MPSUM_List_Table.php:583 includes/MPSUM_Logs_List_Table.php:322
+msgid "%1$s %2$d"
+msgstr "%1$s %2$d"
+
+#: includes/MPSUM_List_Table.php:159
+msgid "List View"
+msgstr "Afficher en liste"
+
+#: includes/MPSUM_List_Table.php:160
+msgid "Excerpt View"
+msgstr "Afficher les extraits"
+
+#: includes/MPSUM_List_Table.php:802 includes/MPSUM_Logs_List_Table.php:902
+msgctxt "paging"
+msgid "%1$s of %2$s"
+msgstr "%1$s sur %2$s"
+
+#: includes/MPSUM_List_Table.php:454
+msgid "Select bulk action"
+msgstr "Choix d'action groupée"
+
+#: includes/MPSUM_Plugins_List_Table.php:492
+msgid "Select %s"
+msgstr "Sélectionner %s"
+
+#: includes/MPSUM_Admin.php:726
+msgid "Configure"
+msgstr "Configurer"
+
+#: includes/MPSUM_Admin_Core.php:325
+msgid "Miscellaneous"
+msgstr "Divers"
+
+#: includes/MPSUM_List_Table.php:1031
+msgid "Select All"
+msgstr "Tout choisir"
+
+#: includes/MPSUM_Plugins_List_Table.php:615
+#: includes/MPSUM_Themes_List_Table.php:488
+msgid "By %s"
+msgstr "Par %s"
+
+#: includes/MPSUM_Admin.php:440 includes/MPSUM_Admin_Core.php:286
+msgid "Notifications"
+msgstr "Notifications"
+
+#: includes/MPSUM_Admin.php:535 includes/MPSUM_Admin.php:636
+#: includes/MPSUM_Admin_Ajax.php:1097 includes/MPSUM_Admin_Help.php:49
+msgid "Themes"
+msgstr "Thèmes"
+
+#: templates/reset-options.php:5
+msgid "This will reset all options to as if you have just installed the plugin."
+msgstr "Cela réinitialisera toutes les options comme si vous veniez d&rsquo;installer l&rsquo;extension."
+
+#: includes/MPSUM_List_Table.php:568 includes/MPSUM_Logs_List_Table.php:307
+msgid "Filter by date"
+msgstr "Filtrer par date"
+
+#: includes/MPSUM_List_Table.php:634
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] "%s commentaire"
+msgstr[1] "%s commentaires"
+
+#: includes/MPSUM_List_Table.php:635
+msgid "%s approved comment"
+msgid_plural "%s approved comments"
+msgstr[0] "%s commentaire approuvé"
+msgstr[1] "%s commentaires approuvés"
+
+#: includes/MPSUM_List_Table.php:636
+msgid "%s pending comment"
+msgid_plural "%s pending comments"
+msgstr[0] "%s commentaire en attente"
+msgstr[1] "%s commentaires en attente"
+
+#: includes/MPSUM_List_Table.php:641 includes/MPSUM_List_Table.php:653
+msgid "No comments"
+msgstr "Pas de commentaires"
+
+#: includes/MPSUM_List_Table.php:653
+msgid "No approved comments"
+msgstr "Aucun commentaire approuvé"
+
+#: includes/MPSUM_List_Table.php:737 includes/MPSUM_List_Table.php:1282
+#: includes/MPSUM_Logs_List_Table.php:837
+msgid "%s item"
+msgid_plural "%s items"
+msgstr[0] "%s élément"
+msgstr[1] "%s éléments"
+
+#: includes/MPSUM_List_Table.php:770 includes/MPSUM_Logs_List_Table.php:870
+msgid "First page"
+msgstr "Première page"
+
+#: includes/MPSUM_List_Table.php:819 includes/MPSUM_Logs_List_Table.php:919
+msgid "Last page"
+msgstr "Dernière page"
+
+#: includes/MPSUM_Plugins_List_Table.php:296
+msgid "No plugins found."
+msgstr "Aucune extension trouvée."
+
+#: includes/MPSUM_Plugins_List_Table.php:623
+msgid "More information about %s"
+msgstr "Plus d'informations à propos de %s"
+
+#: includes/MPSUM_Themes_List_Table.php:244
+msgid "No themes found."
+msgstr "Aucun thème trouvé."
+
+#. Plugin Name of the plugin
+#: main.php includes/MPSUM_Admin.php:614 includes/MPSUM_Admin.php:752
+#: includes/MPSUM_Send_Email_Notifications.php:150 main.php:810
+#: templates/notices/dashboard-constant-warning.php:18
+#: templates/notices/thanks-for-using-main-dash.php:18
+msgid "Easy Updates Manager"
+msgstr "Easy Updates Manager"
+
+#: includes/MPSUM_Plugins_List_Table.php:625
+msgid "View details"
+msgstr "Voir les détails"
+
+#: includes/MPSUM_List_Table.php:570 includes/MPSUM_Logs_List_Table.php:309
+msgid "All dates"
+msgstr "Toutes les dates"
+
+#: includes/MPSUM_Admin_Core.php:171
+msgid "Options saved."
+msgstr "Options enregistrées."
+
+#: includes/MPSUM_Admin_Ajax.php:748
+msgid "The exclusion of users option has been updated."
+msgstr "L'option de l'exclusion des utilisateurs a été mise à jour."
+
+#: templates/exclude-users.php:7
+msgid "This option is useful if, for example, you would like to disable updates, but have a user account that can still update WordPress."
+msgstr "Cette option est utile si, par exemple vous voulez désactiver les mises à jour mais que vous avez un utilisateur qui peut toujours mettre à jour WordPress."
+
+#: includes/MPSUM_Admin_Core.php:231
+msgid "These options will enable or disable automatic updates (background updates) of certain parts of WordPress."
+msgstr "Ces options vont activer ou désactiver les mises à jour automatiques (mises à jour en tache de fond) de certaines parties de WordPress."
+
+#: includes/MPSUM_Admin.php:331 includes/MPSUM_Admin_Core.php:282
+msgid "Automatically update your translations."
+msgstr "Mises à jour automatiques de vos traductions."
+
+#: includes/MPSUM_Admin_Core.php:340
+msgid "Removes the WordPress version in the footer."
+msgstr "Retirer la version de WordPress dans le pied."
+
+#: templates/admin-tab-plugins.php:6
+msgid "All plugin updates have been disabled."
+msgstr "Toutes les mises à jour d&rsquo;extensions ont été désactivées."
+
+#: templates/admin-tab-themes.php:5
+msgid "All theme updates have been disabled."
+msgstr "Toutes les mises à jour de thèmes ont été désactivées."
+
+#: includes/MPSUM_Admin_Help.php:27
+msgid "Support on WordPress"
+msgstr "Support sur WordPress"
+
+#: includes/MPSUM_Admin_Help.php:47
+msgid "Use this screen to finely tune which updates and automatic updates you would like to see."
+msgstr "Cet écran permet de régler finement quelles mises à jour et quelles mises à jour automatiques, vous souhaitez voir."
+
+#: includes/MPSUM_Admin_Core.php:205
+msgid "Prevents WordPress from showing it needs to be updated."
+msgstr "Empêche WordPress d'afficher ce qui nécessite une mise à jour."
+
+#: includes/MPSUM_Admin_Help.php:48
+msgid "If plugin updates are enabled and/or automatic updates for plugins are enabled, you can configure which plugins will receive updates and/or automatic updates."
+msgstr "Si les mises à jour d&rsquo;une extension et/ou si les mises à jour automatiques pour des extensions sont activées, vous pouvez configurer celles qui recevront des mises à jour et/ou des mises à jour automatiques."
+
+#: includes/MPSUM_Admin_Help.php:49
+msgid "If theme updates are enabled and/or automatic updates for themes are enabled, you can configure which themes will receive updates and/or automatic updates."
+msgstr "Si les mises à jour d&rsquo;un thème et/ou si les mises à jour automatiques pour des thèmes sont activées, vous pouvez configurer ceux qui recevront des mises à jour et/ou des mises à jour automatiques."
+
+#: includes/MPSUM_Admin_Help.php:51
+msgid "Reset all options or allow certain users to see all updates regardless of what settings you have set."
+msgstr "Réinitialisez toutes les options ou autorisez certains utilisateurs à voir toutes les mises à jour indépendamment des réglages que vous avez défini."
+
+#: includes/MPSUM_Admin_Help.php:75
+msgid "This plugin is tested with the most recent versions of WordPress to ensure that there are no major issues."
+msgstr "Cette extension est testée avec les versions les plus récentes de WordPress pour vous assurer qu'il n'y a pas d'erreur majeure. "
+
+#: includes/MPSUM_List_Table.php:516
+msgid "Show more details"
+msgstr "Afficher plus de détails"
+
+#: includes/MPSUM_List_Table.php:787 includes/MPSUM_List_Table.php:790
+#: includes/MPSUM_Logs_List_Table.php:887
+#: includes/MPSUM_Logs_List_Table.php:890
+msgid "Current Page"
+msgstr "Page actuelle"
+
+#: includes/MPSUM_Plugins_List_Table.php:339
+msgctxt "plugins"
+msgid "All <span class=\"count\">(%s)</span>"
+msgid_plural "All <span class=\"count\">(%s)</span>"
+msgstr[0] "Tout <span class=\"count\">(%s)</span>"
+msgstr[1] "Tous <span class=\"count\">(%s)</span>"
+
+#: includes/MPSUM_Plugins_List_Table.php:630
+msgid "Visit plugin site"
+msgstr "Visiter le site de l&rsquo;extension"
+
+#: includes/MPSUM_Themes_List_Table.php:246
+msgid "You do not appear to have any themes available at this time."
+msgstr "Il apparaît que vous n&rsquo;avez pas de mises à jour de thèmes disponibles actuellement. "
+
+#: includes/MPSUM_Admin_Core.php:197
+msgid "If this option is disabled, this will override all settings."
+msgstr "Si cette option est activée, ceci outrepassera tous les réglages."
+
+#: includes/MPSUM_Admin_Core.php:332
+msgid "Removes the browser nag for people using older browsers."
+msgstr "Retire les alertes de navigateur pour les gens qui utilisent des anciens navigateurs."
+
+#: includes/MPSUM_Plugins_List_Table.php:298
+msgid "You do not appear to have any plugins available at this time."
+msgstr "Il apparaît que vous n&rsquo;ayez pas de mises à jour d&rsquo;extensions disponibles actuellement."
+
+#: includes/MPSUM_Themes_List_Table.php:491
+msgid "Visit theme homepage"
+msgstr "Visiter la page du thème"
+
+#: includes/MPSUM_Admin_Help.php:46
+msgid "You will see multiple tabs where you can configure the update options."
+msgstr "Vous allez voir plusieurs onglets où vous pourrez configurer les options de mises à jour."
+
+#: includes/MPSUM_Admin_Ajax.php:966 templates/admin-tab-advanced.php:8
+msgid "The plugin settings have now been reset."
+msgstr "Les réglages de l'extension ont été réinitialisés."
+
+#: includes/MPSUM_Admin_Core.php:238
+msgid "Automatically update to new major releases (e.g., 4.1, 4.2, 4.3)."
+msgstr "Mise à jour automatique vers les nouvelles versions majeures (Ex : 4.1, 4.2, 4.3)."
+
+#: includes/MPSUM_Reset_Options.php:38 templates/reset-options.php:4
+msgid "Reset options"
+msgstr "Réinitialiser les options"
+
+#: includes/MPSUM_Force_Updates.php:38 templates/force-updates.php:24
+msgid "Force automatic updates"
+msgstr "Forcer les mises à jour automatiques"
+
+#: includes/MPSUM_List_Table.php:466
+msgid "Apply"
+msgstr "Appliquer"
